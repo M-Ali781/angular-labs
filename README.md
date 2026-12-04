@@ -2,6 +2,8 @@
 
 Cours MLIAEdu — 8 laboratoires pratiques sur le projet fil rouge **EduManager**.
 
+> Dépôt : <https://github.com/M-Ali781/angular-labs>
+
 Chaque dossier `labXX/` est un **projet Angular autonome et exécutable** (même application, code cumulé jusqu'au lab concerné), avec ses captures dans `screens/` et son `README.md`.
 
 Le dossier `edumanager/` contient la version de référence complète.
